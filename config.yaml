@@ -1,0 +1,5 @@
+device:
+  connection_name: "/dev/ttyUSB0"
+
+execution:
+  data_saving_interval: "day"
